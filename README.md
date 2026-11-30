@@ -1,8 +1,7 @@
 
 <div align="center">
 
-<img src="./Banner%20pixel%20art%20animado%20com%20Snoopy%20estudando.gif" width="100%" alt="Gabrielle Mendes">
-
+<img src="./Banner%20pixel%20art%20animado%20com%20Snoopy%20estudando.gif" width="75%" alt="Gabrielle Mendes">
 
 **Full Stack Developer | Web & Mobile | UI/UX**
 
