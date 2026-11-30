@@ -105,17 +105,22 @@ Gosto de transformar ideias em experiências digitais funcionais, intuitivas e c
 
 ---
 
+
 ## ✦ GitHub activity
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=gabriellemnunes&show_icons=true&hide_border=true&bg_color=0D1117&title_color=D4A373&text_color=F5DFC1&icon_color=D4A373&include_all_commits=true">
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=gabriellemnunes&show_icons=true&hide_border=true&bg_color=0D1117&title_color=D4A373&text_color=F5DFC1&icon_color=D4A373&cache_seconds=86400">
 
 <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabriellemnunes&layout=compact&hide_border=true&bg_color=0D1117&title_color=D4A373&text_color=F5DFC1">
 
-<img width="75%" src="https://streak-stats.demolab.com/?user=gabriellemnunes&hide_border=true&background=0D1117&ring=D4A373&fire=D4A373&currStreakLabel=D4A373&sideLabels=F5DFC1&dates=A68A64&currStreakNum=F5DFC1&sideNums=F5DFC1">
+<br><br>
+
+<img width="85%" src="https://streak-stats.demolab.com/?user=gabriellemnunes&hide_border=true&background=0D1117&ring=D4A373&fire=D4A373&currStreakLabel=D4A373&sideLabels=F5DFC1&dates=A68A64&currStreakNum=F5DFC1&sideNums=F5DFC1">
 
 </div>
+
+---
 
 ---
 
