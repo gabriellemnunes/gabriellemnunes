@@ -1,128 +1,140 @@
-<h1>
-  Gabrielle Mendes
-  <img src="https://github.com/user-attachments/assets/acaa1c5c-1a73-460a-886f-b461e29130c2" width="35px" alt="GIF">
-</h1>
 
-<p align="left">
-  <strong>Análise e Desenvolvimento de Sistemas | UI/UX | Desenvolvimento Web</strong>
-</p>
+<div align="center">
 
-<p align="left">
-  Estudante de Análise e Desenvolvimento de Sistemas, interessada em desenvolvimento
-  de produtos digitais, UI/UX e tecnologia.
-</p>
+<img src="./snoopy.gif" width="260" alt="Snoopy coding">
 
-<p align="left">
-  Gosto de transformar ideias em soluções funcionais, unindo desenvolvimento e design
-  para criar experiências simples, acessíveis e intuitivas.
-</p>
+# Gabrielle Mendes ✦
 
-<p align="left">
-  Atualmente, estou aprimorando meus conhecimentos em desenvolvimento web,
-  Python, SQL e arquitetura de aplicações.
-</p>
+**Full Stack Developer | Web & Mobile | UI/UX**
 
----
+Estudante de Análise e Desenvolvimento de Sistemas  
+Faculdade Senac Pernambuco · Recife, Brasil
 
-## Sobre mim
-
-- Estudante de Análise e Desenvolvimento de Sistemas
-- Desenvolvimento Front-end e Back-end
-- UI/UX Design e prototipação
-- Interesse em produtos digitais e tecnologia
-- Experiência com projetos acadêmicos e projetos próprios
-- Atualmente aprofundando conhecimentos em Python e SQL
-
----
-
-## Tecnologias e ferramentas
-
-<div align="left">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="45" alt="HTML5" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="45" alt="CSS3" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="45" alt="JavaScript" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="45" alt="React" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="45" alt="Python" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="45" alt="FastAPI" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="45" alt="MySQL" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="45" alt="Git" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="45" alt="GitHub" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="45" alt="Figma" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="45" alt="VS Code" />
+[![Portfolio](https://img.shields.io/badge/Portfólio-59351F?style=for-the-badge&logo=googlechrome&logoColor=F5DFC1)](https://gabimdev.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-59351F?style=for-the-badge&logo=linkedin&logoColor=F5DFC1)](https://www.linkedin.com/in/gabrielle-mendes-a45684384/)
+[![Gmail](https://img.shields.io/badge/Gmail-59351F?style=for-the-badge&logo=gmail&logoColor=F5DFC1)](mailto:gabriellemendesn@gmail.com)
 
 </div>
 
 ---
 
-## Projetos
+## ✦ About me
 
-### Recordar
+Olá! Sou Gabrielle, estudante de Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento Full Stack, aplicações web e mobile e UI/UX.
 
-Plataforma de cuidado compartilhado voltada para pessoas idosas, desenvolvida para apoiar a memória e a rotina de saúde.
+Minha trajetória inclui residências tecnológicas com o Porto Digital e em parceria com a Globo, além de projetos envolvendo inteligência artificial, acessibilidade e análise de dados.
 
-A proposta conecta idosos, profissionais de saúde e, futuramente, familiares e cuidadores, buscando preservar autonomia, privacidade e independência.
+Gosto de transformar ideias em experiências digitais funcionais, intuitivas e criativas.
 
-**Tecnologias:** HTML, CSS, FastAPI, MongoDb e Figma.
+- Formação: Análise e Desenvolvimento de Sistemas — Senac.
+- Foco: desenvolvimento Full Stack, Web e Mobile.
+- Interesses: UI/UX, acessibilidade e inteligência artificial.
+- Objetivo: estágio em desenvolvimento de software.
 
----
-
-### NutriTEA
-
-Plataforma voltada para acompanhamento nutricional de pessoas com TEA e seletividade alimentar.
-
-O projeto busca facilitar o acompanhamento entre pacientes, familiares e profissionais de saúde, com foco em acessibilidade e organização das informações.
-
-**Tecnologias:** Figma, UI/UX e Desenvolvimento Web.
-
----
-
-### A.P.S — Acervo de Projetos Senac
-
-Sistema desenvolvido para organização e gerenciamento de projetos acadêmicos.
-
-A aplicação conta com gerenciamento de usuários, projetos, visibilidade pública e privada, Kanban e relatórios.
-
-**Tecnologias:** React, FastAPI e MySQL.
-
----
-
-## GitHub Stats
+## ✦ Tech stack
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=gabriellemnunes&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true" />
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabriellemnunes&layout=compact&theme=transparent&hide_border=true&langs_count=8" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,python,java,django,mongodb,postgres,mysql,sqlite,figma,git,github,docker,vscode&perline=10" />
 
 </div>
 
----
+| Área | Tecnologias |
+| :--- | :--- |
+| Linguagens | JavaScript, TypeScript, Python, Java, SQL |
+| Front-end | React, HTML, CSS |
+| Mobile | React Native, Expo |
+| Back-end | Node.js, Express, Django, APIs REST |
+| Database | MongoDB, PostgreSQL, MySQL, SQLite |
+| Design | Figma, UI/UX, Prototipação |
+| Tools | Git, GitHub, Docker, VS Code |
+| AI Tools | Claude Code, Codex |
 
-## Contato
+## ✦ Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Recordar](https://github.com/gabriellemnunes/frontend-recordar-mobile)
+
+Plataforma de saúde digital com inteligência artificial, acessibilidade e gerenciamento de consultas e medicamentos.
+
+`React Native` `Node.js` `MongoDB`
+
+</td>
+<td width="50%" valign="top">
+
+### [Globo Flow](https://github.com/DiogenesChristian/teleprompt-frontend)
+
+Teleprompter web com reconhecimento de voz, edição de roteiros e comunicação em tempo real.
+
+`React` `Node.js` `WebSocket`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Spotify & YouTube](https://github.com/gabriellemnunes/projeto-spotify-youtube)
+
+Análise de tendências musicais com integração de APIs, processos ETL e dashboards interativos.
+
+`Python` `PostgreSQL` `Streamlit`
+
+</td>
+<td width="50%" valign="top">
+
+### [Mormaço Café](https://github.com/gabriellemnunes/mormaco-cafe)
+
+Projeto web que conecta identidade visual, criatividade e experiência do usuário.
+
+`Web Development` `UI/UX`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [TaskFlow](https://github.com/gabriellemnunes/taskflow-frontend)
+
+Aplicação Full Stack para gerenciamento de tarefas e integração de APIs.
+
+`CRUD` `REST API` `Full Stack`
+
+</td>
+<td width="50%" valign="top">
+
+### [My Portfolio](https://gabimdev.netlify.app/)
+
+Meu espaço para compartilhar projetos, experiências e identidade criativa.
+
+`Development` `Design` `Creativity`
+
+</td>
+</tr>
+</table>
+
+## ✦ My journey
+
+| Ano | Experiência |
+| :--- | :--- |
+| 2026 | Residência Tecnológica em parceria com a Globo |
+| 2025 | Residência Tecnológica no Porto Digital |
+| 2025 – 2027 | Análise e Desenvolvimento de Sistemas — Senac |
+
+---
 
 <div align="center">
 
-<a href="mailto:gabriellemendesn@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-gabriellemendesn%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-</a>
+### Let's connect!
 
-<a href="https://www.linkedin.com/in/gabrielle-mendes-a45684384">
-  <img src="https://img.shields.io/badge/LinkedIn-Gabrielle%20Mendes-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
+[Portfólio](https://gabimdev.netlify.app/) ·
+[LinkedIn](https://www.linkedin.com/in/gabrielle-mendes-a45684384/) ·
+[E-mail](mailto:gabriellemendesn@gmail.com)
 
-<a href="https://github.com/gabriellemnunes">
-  <img src="https://img.shields.io/badge/GitHub-gabriellemnunes-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+*Building with code, designing with purpose.*
 
-</div>
-
----
-
-<div align="center">
-
-**Gabrielle Mendes**
-
-Análise e Desenvolvimento de Sistemas · UI/UX · Desenvolvimento Web
+✦
 
 </div>
