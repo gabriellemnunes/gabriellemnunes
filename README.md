@@ -1,9 +1,9 @@
 
 <div align="center">
 
-<img src="./snoopy.gif" width="260" alt="Snoopy coding">
+<img src="./banner.gif" width="100%" alt="Gabrielle Mendes">
 
-# Gabrielle Mendes ✦
+
 
 **Full Stack Developer | Web & Mobile | UI/UX**
 
