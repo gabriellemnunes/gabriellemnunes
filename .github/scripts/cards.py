@@ -13,9 +13,9 @@ repos=[r for r in repos if not r['fork']]
 langs={}
 for r in repos:
  for k,v in api('repos/'+r['full_name']+'/languages').items():langs[k]=langs.get(k,0)+v
-cream='#F5DFC1'; gold='#D4A373'; bg='#0C1424'; colors=[cream,gold,'#A68A64','#98765B','#795548','#BBA58B']
+cream='#F5DFC1'; gold='#D4A373'; colors=[cream,gold,'#A68A64','#98765B','#795548','#BBA58B']
 def txt(x,y,s,size=15,color=cream):return f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}">{html.escape(str(s))}</text>'
-def svg(body):return '<svg xmlns="http://www.w3.org/2000/svg" width="460" height="220" viewBox="0 0 460 220"><rect width="460" height="220" fill="'+bg+'"/><g font-family="Verdana, sans-serif">'+body+'</g></svg>'
+def svg(body):return '<svg xmlns="http://www.w3.org/2000/svg" width="460" height="220" viewBox="0 0 460 220"><g font-family="Verdana, sans-serif">'+body+'</g></svg>'
 Path('assets').mkdir(exist_ok=True)
 b=txt(24,34,'GitHub Stats',20,gold)
 for i,(k,v) in enumerate([('Public repositories',len(repos)),('Total stars',sum(r['stargazers_count'] for r in repos)),('Total forks',sum(r['forks_count'] for r in repos)),('Followers',api('users/'+user)['followers'])]):b+=txt(24,76+i*34,k)+txt(235,76+i*34,v)
