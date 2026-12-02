@@ -1,0 +1,34 @@
+name: Update cream GitHub cards
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 6 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/cream-cards.yml'
+      - '.github/scripts/cards.py'
+permissions:
+  contents: write
+concurrency:
+  group: profile-cards-${{ github.ref }}
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate and validate SVG cards
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/cards.py
+      - name: Save cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/github-stats.svg assets/github-languages.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Update GitHub cards"
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
