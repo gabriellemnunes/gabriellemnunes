@@ -116,7 +116,7 @@ Gosto de transformar ideias em experiências digitais funcionais, intuitivas e c
 
 <br><br>
 
-<img width="85%" src="https://streak-stats.demolab.com/?user=gabriellemnunes&hide_border=true&background=0C1424&ring=D4A373&fire=D4A373&currStreakLabel=F5DFC1&sideLabels=F5DFC1&dates=A68A64&currStreakNum=F5DFC1&sideNums=F5DFC1" alt="GitHub contribution streak">
+<img width="85%" src="https://streak-stats.demolab.com/?user=gabriellemnunes&hide_border=true&background=00000000&ring=D4A373&fire=D4A373&currStreakLabel=F5DFC1&sideLabels=F5DFC1&dates=A68A64&currStreakNum=F5DFC1&sideNums=F5DFC1" alt="GitHub contribution streak">
 
 </div>
 
